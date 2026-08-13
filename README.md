@@ -1,4 +1,4 @@
-# 🤖 Resume Q&A Chatbot (RAG)
+#  Resume Q&A Chatbot (RAG)
 
 A Retrieval-Augmented Generation chatbot that answers questions about a resume/document using LangChain, FAISS, and Groq's Llama 3.3 70B — with a Streamlit chat interface.
 
