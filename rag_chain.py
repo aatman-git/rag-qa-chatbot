@@ -28,7 +28,7 @@ def get_rag_chain():
     vectorstore = build_vectorstore()
     retriever = vectorstore.as_retriever(search_kwargs={"k": 5})
 
-    llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0)
+    llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
 
     prompt = ChatPromptTemplate.from_template("""
 Answer the question based only on the following context:
