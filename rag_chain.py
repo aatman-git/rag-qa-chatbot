@@ -11,7 +11,8 @@ from langchain_core.runnables import RunnablePassthrough
 
 load_dotenv()
 
-def build_vectorstore(pdf_path="sample_resume.pdf"):
+def build_vectorstore(pdf_path="Aatman_CV.pdf"):
+
     """Build the FAISS index in memory from the PDF, instead of loading a pre-saved one."""
     loader = PyPDFLoader(pdf_path)
     documents = loader.load()
